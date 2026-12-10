@@ -7629,6 +7629,31 @@
       <string>nine-deva.loclNEP.tf</string>
       <string>lineseparator</string>
       <string>paragraphseparator</string>
+      <string>Icaron</string>
+      <string>Ocaron</string>
+      <string>Ucaron</string>
+      <string>Udieresisacute</string>
+      <string>Udieresiscaron</string>
+      <string>Udieresisgrave</string>
+      <string>Udieresismacron</string>
+      <string>icaron</string>
+      <string>ocaron</string>
+      <string>ucaron</string>
+      <string>udieresisacute</string>
+      <string>udieresiscaron</string>
+      <string>udieresisgrave</string>
+      <string>udieresismacron</string>
+      <string>icaron.sc</string>
+      <string>ocaron.sc</string>
+      <string>ucaron.sc</string>
+      <string>udieresisacute.sc</string>
+      <string>udieresiscaron.sc</string>
+      <string>udieresisgrave.sc</string>
+      <string>udieresismacron.sc</string>
+      <string>dieresiscomb_gravecomb</string>
+      <string>dieresiscomb_acutecomb</string>
+      <string>dieresiscomb_caroncomb</string>
+      <string>dieresiscomb_macroncomb</string>
     </array>
     <key>public.openTypeCategories</key>
     <dict>
@@ -8018,6 +8043,8 @@
       <string>base</string>
       <key>Ibreve</key>
       <string>base</string>
+      <key>Icaron</key>
+      <string>base</string>
       <key>Icircumflex</key>
       <string>base</string>
       <key>Idieresis</key>
@@ -8157,6 +8184,8 @@
       <key>Obarreddieresis-cy</key>
       <string>base</string>
       <key>Obreve</key>
+      <string>base</string>
+      <key>Ocaron</key>
       <string>base</string>
       <key>Ocircumflex</key>
       <string>base</string>
@@ -8364,11 +8393,21 @@
       <string>base</string>
       <key>Ubreve</key>
       <string>base</string>
+      <key>Ucaron</key>
+      <string>base</string>
       <key>Ucircumflex</key>
       <string>base</string>
       <key>Udieresis</key>
       <string>base</string>
       <key>Udieresis-cy</key>
+      <string>base</string>
+      <key>Udieresisacute</key>
+      <string>base</string>
+      <key>Udieresiscaron</key>
+      <string>base</string>
+      <key>Udieresisgrave</key>
+      <string>base</string>
+      <key>Udieresismacron</key>
       <string>base</string>
       <key>Udotbelow</key>
       <string>base</string>
@@ -10322,6 +10361,14 @@
       <string>mark</string>
       <key>dieresiscomb.sc</key>
       <string>mark</string>
+      <key>dieresiscomb_acutecomb</key>
+      <string>mark</string>
+      <key>dieresiscomb_caroncomb</key>
+      <string>mark</string>
+      <key>dieresiscomb_gravecomb</key>
+      <string>mark</string>
+      <key>dieresiscomb_macroncomb</key>
+      <string>mark</string>
       <key>dii-telugu</key>
       <string>base</string>
       <key>dje-cy</key>
@@ -11711,6 +11758,10 @@
       <key>ibreve</key>
       <string>base</string>
       <key>ibreve.sc</key>
+      <string>base</string>
+      <key>icaron</key>
+      <string>base</string>
+      <key>icaron.sc</key>
       <string>base</string>
       <key>icircumflex</key>
       <string>base</string>
@@ -14251,6 +14302,10 @@
       <key>obreve</key>
       <string>base</string>
       <key>obreve.sc</key>
+      <string>base</string>
+      <key>ocaron</key>
+      <string>base</string>
+      <key>ocaron.sc</key>
       <string>base</string>
       <key>ocircumflex</key>
       <string>base</string>
@@ -17000,6 +17055,10 @@
       <string>base</string>
       <key>ubreve.sc</key>
       <string>base</string>
+      <key>ucaron</key>
+      <string>base</string>
+      <key>ucaron.sc</key>
+      <string>base</string>
       <key>ucircumflex</key>
       <string>base</string>
       <key>ucircumflex.sc</key>
@@ -17015,6 +17074,22 @@
       <key>udieresis-cy.sc</key>
       <string>base</string>
       <key>udieresis.sc</key>
+      <string>base</string>
+      <key>udieresisacute</key>
+      <string>base</string>
+      <key>udieresisacute.sc</key>
+      <string>base</string>
+      <key>udieresiscaron</key>
+      <string>base</string>
+      <key>udieresiscaron.sc</key>
+      <string>base</string>
+      <key>udieresisgrave</key>
+      <string>base</string>
+      <key>udieresisgrave.sc</key>
+      <string>base</string>
+      <key>udieresismacron</key>
+      <string>base</string>
+      <key>udieresismacron.sc</key>
       <string>base</string>
       <key>udotbelow</key>
       <string>base</string>
@@ -18263,6 +18338,8 @@
       <string>uni0406</string>
       <key>Ia-cy</key>
       <string>uni042F</string>
+      <key>Icaron</key>
+      <string>uni01CF</string>
       <key>Idieresis-cy</key>
       <string>uni04E4</string>
       <key>Idotbelow</key>
@@ -18399,6 +18476,8 @@
       <string>uni04E8</string>
       <key>Obarreddieresis-cy</key>
       <string>uni04EA</string>
+      <key>Ocaron</key>
+      <string>uni01D1</string>
       <key>Ocircumflexacute</key>
       <string>uni1ED0</string>
       <key>Ocircumflexdotbelow</key>
@@ -18611,8 +18690,18 @@
       <string>uni2161</string>
       <key>U-cy</key>
       <string>uni0423</string>
+      <key>Ucaron</key>
+      <string>uni01D3</string>
       <key>Udieresis-cy</key>
       <string>uni04F0</string>
+      <key>Udieresisacute</key>
+      <string>uni01D7</string>
+      <key>Udieresiscaron</key>
+      <string>uni01D9</string>
+      <key>Udieresisgrave</key>
+      <string>uni01DB</string>
+      <key>Udieresismacron</key>
+      <string>uni01D5</string>
       <key>Udotbelow</key>
       <string>uni1EE4</string>
       <key>Uhookabove</key>
@@ -21025,6 +21114,14 @@
       <string>uni0308.cap</string>
       <key>dieresiscomb.sc</key>
       <string>uni0308.sc</string>
+      <key>dieresiscomb_acutecomb</key>
+      <string>uni03080301</string>
+      <key>dieresiscomb_caroncomb</key>
+      <string>uni0308030C</string>
+      <key>dieresiscomb_gravecomb</key>
+      <string>uni03080300</string>
+      <key>dieresiscomb_macroncomb</key>
+      <string>uni03080304</string>
       <key>difat-ethiopic</key>
       <string>uni1394</string>
       <key>dii-sinhala</key>
@@ -23033,6 +23130,10 @@
       <string>uni044F</string>
       <key>ia-cy.sc</key>
       <string>uni044F.sc</string>
+      <key>icaron</key>
+      <string>uni01D0</string>
+      <key>icaron.sc</key>
+      <string>uni01D0.sc</string>
       <key>idieresis-cy</key>
       <string>uni04E5</string>
       <key>idieresis-cy.sc</key>
@@ -26309,6 +26410,10 @@
       <string>uni04EB</string>
       <key>obarreddieresis-cy.sc</key>
       <string>uni04EB.sc</string>
+      <key>ocaron</key>
+      <string>uni01D2</string>
+      <key>ocaron.sc</key>
+      <string>uni01D2.sc</string>
       <key>ocircumflexacute</key>
       <string>uni1ED1</string>
       <key>ocircumflexacute.sc</key>
@@ -29985,6 +30090,10 @@
       <string>uni17BD.below2</string>
       <key>uaMark-khmer.ro</key>
       <string>uni17BD.ro</string>
+      <key>ucaron</key>
+      <string>uni01D4</string>
+      <key>ucaron.sc</key>
+      <string>uni01D4.sc</string>
       <key>udaat-gurmukhi</key>
       <string>uni0A51</string>
       <key>udatta-deva</key>
@@ -29993,6 +30102,22 @@
       <string>uni04F1</string>
       <key>udieresis-cy.sc</key>
       <string>uni04F1.sc</string>
+      <key>udieresisacute</key>
+      <string>uni01D8</string>
+      <key>udieresisacute.sc</key>
+      <string>uni01D8.sc</string>
+      <key>udieresiscaron</key>
+      <string>uni01DA</string>
+      <key>udieresiscaron.sc</key>
+      <string>uni01DA.sc</string>
+      <key>udieresisgrave</key>
+      <string>uni01DC</string>
+      <key>udieresisgrave.sc</key>
+      <string>uni01DC.sc</string>
+      <key>udieresismacron</key>
+      <string>uni01D6</string>
+      <key>udieresismacron.sc</key>
+      <string>uni01D6.sc</string>
       <key>udotbelow</key>
       <string>uni1EE5</string>
       <key>udotbelow.sc</key>

@@ -23,7 +23,7 @@ from ufoLib2 import Font
 #     makeUnicodeToGlyphNameMapping,
 # )
 
-font = Font.open("source/GoogleSans/GoogleSans-opsz18-wght380-GRAD0.ufo")
+font = Font.open("sources/GoogleSans-opsz18-wght380-GRAD0.ufo")
 
 smallcaps = set(g.name for g in font if g.name is not None and ".sc" in g.name)
 
