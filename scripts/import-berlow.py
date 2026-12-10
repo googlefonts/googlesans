@@ -61,7 +61,7 @@ STYLE_SUFFIX = {
 }
 
 SOURCE_DIR = Path("../GoogleSans-fb/sources/GS Cubic Sources/")
-TARGET_DIR = Path("source/GoogleSans/")
+TARGET_DIR = Path("sources/")
 
 for src, dst in MAPPING.items():
     source = Font(SOURCE_DIR / src)

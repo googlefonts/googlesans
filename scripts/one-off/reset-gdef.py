@@ -301,7 +301,7 @@ MARKS = set(
     "combiningAnusvara-malayalam candrabindu-malayalam verticalBarVirama-malayalam circularVirama-malayalam halant-malayalam lVocalicMatra-malayalam llVocalicMatra-malayalam".split()
 )
 
-for path in Path("source/GoogleSans/").glob("*.ufo"):
+for path in Path("sources/").glob("*.ufo"):
     ufo = Font.open(path)
     otc = ufo.lib["public.openTypeCategories"]
 

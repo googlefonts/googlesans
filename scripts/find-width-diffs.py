@@ -18,7 +18,7 @@ from pathlib import Path
 from ufoLib2 import Font
 
 
-TARGET_DIR = Path("source/GoogleSans/")
+TARGET_DIR = Path("sources/")
 DEFAULT = {
     "GoogleSans-opsz17-wght380-GRAD-50.ufo": "GoogleSans-opsz17-wght380-GRAD0.ufo",
     "GoogleSans-opsz17-wght380-GRAD200.ufo": "GoogleSans-opsz17-wght380-GRAD0.ufo",

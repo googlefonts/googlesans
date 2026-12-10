@@ -325,7 +325,7 @@ TEST_LOCATIONS = [
 
 INPUTS = [
     Input(
-        PACKAGE_DIR / "../../source/GoogleSans/GoogleSans.designspace",
+        PACKAGE_DIR / "../../sources/GoogleSans.designspace",
         TEST_LOCATIONS,
         lambda source: ufo2ft.compileVariableTTF(source),
         [

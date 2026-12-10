@@ -306,8 +306,8 @@ MARKS = [
 ]
 
 for p in [
-    *Path("source/GoogleSans/staging/u").glob("*.ufo"),
-    *Path("source/GoogleSans/staging/i").glob("*.ufo"),
+    *Path("sources/staging/u").glob("*.ufo"),
+    *Path("sources/staging/i").glob("*.ufo"),
 ]:
     print(p.name)
 
