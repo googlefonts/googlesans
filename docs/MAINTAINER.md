@@ -90,7 +90,7 @@ The sources are normalized according to [fontTools.ufoLib](https://fonttools.rea
 Normalize the sources (reset formatting, scrub data and remake the GDEF table) with
 
 ```
-$ python3 scripts/gs-normalize-designspace.py
+$ uv run scripts/gs-normalize-designspace.py
 ```
 
 ### Conventions for External Vendors
@@ -119,8 +119,8 @@ A glyph list is enough for the import. The import script will grab all kerning g
 
 If you want more control over what groups are imported, you can provide a group list. Getting a group list needs a script, as Glyphs.app and Fontlab name kerning groups differently, making retrieval tedious. For Glyphs.app files, use:
 
-```
-$ python3 scripts/gs-print-kerning-groups.py sources/GoogleSansSomeScript.glyphs --glyphs-list import_glyphs.txt > import_groups.txt
+```bash
+$ uv run scripts/gs-print-kerning-groups.py sources/staging/GoogleSans.glyphs --glyphs-list sources/staging/import_glyphs.txt > import_groups.txt
 ```
 
 Example file contents:
@@ -173,9 +173,9 @@ Assuming the vendor delivered 2 Glyphs.app source files, uprights and italics, t
 3. Import the resulting Designspaces into their intended target Designspaces:
 
 ```bash
-$ python3 scripts/gs-merge-designspace.py --source sources/staging/GoogleSansSomeScript.designspace --target sources/GoogleSans.designspace --import-glyphs-file sources/staging/import_glyphs.txt
+$ uv run scripts/gs-merge-designspace.py --source sources/staging/GoogleSans.designspace --target sources/GoogleSans.designspace --import-glyphs-file sources/staging/import_glyphs.txt
 
-$ python3 scripts/gs-merge-designspace.py --source sources/staging/GoogleSansSomeScript-Italic.designspace --target sources/GoogleSans-Italic.designspace --import-glyphs-file sources/staging/import_glyphs_italic.txt
+$ uv run scripts/gs-merge-designspace.py --source sources/staging/GoogleSans-Italic.designspace --target sources/GoogleSans-Italic.designspace --import-glyphs-file sources/staging/import_glyphs_italic.txt
 ```
 
 (Note: if you also have a group list, specify it as an additional switch like so: `--import-groups-file import_groups_italic.txt`)
@@ -190,12 +190,12 @@ print(Glyphs.productionGlyphName("k_ssa_uMatra-tamil"))
 
 6. Consider which of the imported glyphs need anchor propagation; edit the list kept in `scripts/internal/normalize.py`
 
-7. Run `python3 scripts/gs-normalize-designspace.py`.
+7. Run `uv run scripts/gs-normalize-designspace.py`.
 
 8. Run the production name checks, to look for edge cases that may have slipped through (e.g. multiple glyphs being assigned the same production name):
 
 ```bash
-python3 scripts/check-production-names.py sources/*.designspace
+uv run scripts/check-production-names.py sources/*.designspace
 ```
 
 ![Quality Assurance Workflow](assets/merge_process.png)
@@ -245,7 +245,7 @@ The directory `qa/shaping/` contains `.json` files of the following format:
 The files currently have to be created by hand. Give them a descriptive name, ideally prefixed by the script they pertain to. To fill them with the shaping results of a list of fonts, essentially setting their output in stone, run:
 
 ```bash
-$ python3 qa/update_shaping_test_data.py qa/shaping/my_file.json \
+$ uv run qa/update_shaping_test_data.py qa/shaping/my_file.json \
     build/GoogleSans/variable/*.ttf build/GoogleSans/static/*.ttf
 ```
 
@@ -271,7 +271,7 @@ After a merge, the lists must be updated to reflect the new definitions expected
 2. Produce new lists based on the newly built fonts' glyph definitions.
 
 ```bash
-$ python3 scripts/gs-update-glyphset-qa-files.py
+$ uv run scripts/gs-update-glyphset-qa-files.py
 ```
 
 3. Manually review the changes, to ensure that only the appropriate definitions have changed.
