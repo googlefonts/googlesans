@@ -17,20 +17,20 @@ from pathlib import Path
 from fontTools.ttLib import TTFont
 
 for font_path in (
-    "build/GoogleSans/static/GoogleSans-Bold.ttf",
-    "build/GoogleSans/static/GoogleSans-BoldItalic.ttf",
-    "build/GoogleSans/static/GoogleSans-Italic.ttf",
-    "build/GoogleSans/static/GoogleSans-Medium.ttf",
-    "build/GoogleSans/static/GoogleSans-MediumItalic.ttf",
-    "build/GoogleSans/static/GoogleSans-Regular.ttf",
-    "build/GoogleSans/static/GoogleSansText-Bold.ttf",
-    "build/GoogleSans/static/GoogleSansText-BoldItalic.ttf",
-    "build/GoogleSans/static/GoogleSansText-Italic.ttf",
-    "build/GoogleSans/static/GoogleSansText-Medium.ttf",
-    "build/GoogleSans/static/GoogleSansText-MediumItalic.ttf",
-    "build/GoogleSans/static/GoogleSansText-Regular.ttf",
-    "build/GoogleSans/variable/GoogleSans-Italic[GRAD,opsz,wght].ttf",
-    "build/GoogleSans/variable/GoogleSans[GRAD,opsz,wght].ttf",
+    "fonts/static/GoogleSans-Bold.ttf",
+    "fonts/static/GoogleSans-BoldItalic.ttf",
+    "fonts/static/GoogleSans-Italic.ttf",
+    "fonts/static/GoogleSans-Medium.ttf",
+    "fonts/static/GoogleSans-MediumItalic.ttf",
+    "fonts/static/GoogleSans-Regular.ttf",
+    "fonts/static/GoogleSansText-Bold.ttf",
+    "fonts/static/GoogleSansText-BoldItalic.ttf",
+    "fonts/static/GoogleSansText-Italic.ttf",
+    "fonts/static/GoogleSansText-Medium.ttf",
+    "fonts/static/GoogleSansText-MediumItalic.ttf",
+    "fonts/static/GoogleSansText-Regular.ttf",
+    "fonts/variable/GoogleSans-Italic[GRAD,opsz,wght].ttf",
+    "fonts/variable/GoogleSans[GRAD,opsz,wght].ttf",
 ):
     font = TTFont(font_path)
     font_glyphsetdef = Path(
