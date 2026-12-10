@@ -161,7 +161,9 @@ converted to the Designspace + UFO format.
 2. Turn the vendor's Glyphs.app sources into UFOs, in the same `sources/staging/` folder:
 
 ```bash
-$ python scripts/gs-glyphs2ufo.py sources/staging/*.glyphs
+$ uv venv --python 3.12
+$ uv pip install -r requirements.txt
+$ uv run scripts/gs-glyphs2ufo.py sources/staging/*.glyphs
 ```
 
 Assuming the vendor delivered 2 Glyphs.app source files, uprights and italics, the `gs-glyphs2ufo.py` script will convert both to Designspace + UFOs and place them into the same `sources/staging/` folder.
