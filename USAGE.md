@@ -233,3 +233,11 @@ Support for tabular (monospaced) figures. Default figures are proportional width
 
 - Includes Bulgarian localized variants for the following glyphs:
   `ДЛФ` (and their respective Small Caps), `вгджзийѝклптфцшщьъыю`. May be useful for applications that do not support `locl` OpenType feature.
+
+### `ss09`
+
+- Alternate Symbols
+
+### `ss10`
+
+- Alternate Gamma-latin

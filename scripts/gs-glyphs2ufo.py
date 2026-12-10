@@ -71,7 +71,14 @@ for glyphs_file_path in parsed_args.glyphs_file:
         propagate_anchors=False,  # Not in my sources you don't.
         write_skipexportglyphs=True,
     )
-    designspace.findDefault()
+    # There's a problem with axis mappings, set the default ourselves
+    designspace.default = next(
+        source
+        for source in designspace.sources
+        if source.location == {"Weight": 380, "Size": 18, "Grade": 0}
+    )
+    # The correct way is this:
+    # designspace.findDefault()
 
     normalize.scrub_designspace(designspace, ROOT_DIR)
 
