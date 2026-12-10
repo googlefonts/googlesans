@@ -2458,6 +2458,7 @@
       <string>Gcircumflex</string>
       <string>Gcommaaccent</string>
       <string>Gdotaccent</string>
+      <string>Gcaron</string>
     </array>
     <key>public.kern1.LAT_Germandbls</key>
     <array>
@@ -2485,6 +2486,7 @@
       <string>Ncommaaccent</string>
       <string>Ndotaccent</string>
       <string>Ntilde</string>
+      <string>Hdotbelow</string>
     </array>
     <key>public.kern1.LAT_Hbar</key>
     <array>
@@ -2546,6 +2548,7 @@
       <string>Otilde</string>
       <string>Q</string>
       <string>Schwa</string>
+      <string>Ddotbelow</string>
     </array>
     <key>public.kern1.LAT_Ohorn</key>
     <array>
@@ -2566,6 +2569,7 @@
       <string>Racute</string>
       <string>Rcaron</string>
       <string>Rcommaaccent</string>
+      <string>Rdotbelow</string>
     </array>
     <key>public.kern1.LAT_S</key>
     <array>
@@ -2584,6 +2588,7 @@
       <string>Tcaron</string>
       <string>Tcedilla</string>
       <string>Tcommaaccent</string>
+      <string>Tdotbelow</string>
     </array>
     <key>public.kern1.LAT_Thorn</key>
     <array>
@@ -2654,6 +2659,7 @@
       <string>Zacute</string>
       <string>Zcaron</string>
       <string>Zdotaccent</string>
+      <string>Zdotbelow</string>
     </array>
     <key>public.kern1.LAT_a.sc</key>
     <array>
@@ -2792,6 +2798,7 @@
       <string>gcircumflex.sc</string>
       <string>gcommaaccent.sc</string>
       <string>gdotaccent.sc</string>
+      <string>gcaron.sc</string>
     </array>
     <key>public.kern1.LAT_germandbs</key>
     <array>
@@ -2814,6 +2821,7 @@
       <string>ncaron.sc</string>
       <string>ncommaaccent.sc</string>
       <string>ntilde.sc</string>
+      <string>hdotbelow.sc</string>
     </array>
     <key>public.kern1.LAT_hbar.sc</key>
     <array>
@@ -2917,6 +2925,7 @@
       <string>l</string>
       <string>lacute</string>
       <string>lcommaaccent</string>
+      <string>ddotbelow</string>
     </array>
     <key>public.kern1.LAT_l.sc</key>
     <array>
@@ -2975,6 +2984,7 @@
       <string>ndotaccent</string>
       <string>ntilde</string>
       <string>acaron</string>
+      <string>hdotbelow</string>
     </array>
     <key>public.kern1.LAT_o</key>
     <array>
@@ -3034,6 +3044,7 @@
       <string>otilde.sc</string>
       <string>q.sc</string>
       <string>schwa.sc</string>
+      <string>ddotbelow.sc</string>
     </array>
     <key>public.kern1.LAT_ohorn</key>
     <array>
@@ -3065,6 +3076,7 @@
       <string>gcommaaccent</string>
       <string>gdotaccent</string>
       <string>q</string>
+      <string>gcaron</string>
     </array>
     <key>public.kern1.LAT_r</key>
     <array>
@@ -3073,6 +3085,7 @@
       <string>racute</string>
       <string>rcaron</string>
       <string>rcommaaccent</string>
+      <string>rdotbelow</string>
     </array>
     <key>public.kern1.LAT_r.sc</key>
     <array>
@@ -3080,6 +3093,7 @@
       <string>racute.sc</string>
       <string>rcaron.sc</string>
       <string>rcommaaccent.sc</string>
+      <string>rdotbelow.sc</string>
     </array>
     <key>public.kern1.LAT_s</key>
     <array>
@@ -3112,6 +3126,7 @@
       <string>tcaron</string>
       <string>tcedilla</string>
       <string>tcommaaccent</string>
+      <string>tdotbelow</string>
     </array>
     <key>public.kern1.LAT_t.sc</key>
     <array>
@@ -3120,6 +3135,7 @@
       <string>tcaron.sc</string>
       <string>tcedilla.sc</string>
       <string>tcommaaccent.sc</string>
+      <string>tdotbelow.sc</string>
     </array>
     <key>public.kern1.LAT_thorn.sc</key>
     <array>
@@ -3173,10 +3189,13 @@
       <string>ygrave</string>
       <string>yhookabove</string>
       <string>ytilde</string>
+      <string>gamma-latin</string>
     </array>
     <key>public.kern1.LAT_v.sc</key>
     <array>
       <string>v.sc</string>
+      <string>gamma-latin.sc</string>
+      <string>gamma-latin.sc.alt</string>
     </array>
     <key>public.kern1.LAT_w</key>
     <array>
@@ -3227,6 +3246,7 @@
       <string>zacute</string>
       <string>zcaron</string>
       <string>zdotaccent</string>
+      <string>zdotbelow</string>
     </array>
     <key>public.kern1.LAT_z.sc</key>
     <array>
@@ -3234,6 +3254,7 @@
       <string>zacute.sc</string>
       <string>zcaron.sc</string>
       <string>zdotaccent.sc</string>
+      <string>zdotbelow.sc</string>
     </array>
     <key>public.kern1.Las-georgian</key>
     <array>
@@ -9508,6 +9529,9 @@
       <string>Rcommaaccent</string>
       <string>Thorn</string>
       <string>prescription</string>
+      <string>Ddotbelow</string>
+      <string>Hdotbelow</string>
+      <string>Rdotbelow</string>
     </array>
     <key>public.kern2.LAT_Hbar</key>
     <array>
@@ -9571,6 +9595,7 @@
       <string>Otilde</string>
       <string>Q</string>
       <string>Schwa</string>
+      <string>Gcaron</string>
     </array>
     <key>public.kern2.LAT_Oopen</key>
     <array>
@@ -9593,6 +9618,7 @@
       <string>Tcaron</string>
       <string>Tcedilla</string>
       <string>Tcommaaccent</string>
+      <string>Tdotbelow</string>
     </array>
     <key>public.kern2.LAT_U</key>
     <array>
@@ -9650,6 +9676,7 @@
       <string>Zacute</string>
       <string>Zcaron</string>
       <string>Zdotaccent</string>
+      <string>Zdotbelow</string>
     </array>
     <key>public.kern2.LAT_a</key>
     <array>
@@ -9796,6 +9823,9 @@
       <string>rcaron.sc</string>
       <string>rcommaaccent.sc</string>
       <string>thorn.sc</string>
+      <string>ddotbelow.sc</string>
+      <string>hdotbelow.sc</string>
+      <string>rdotbelow.sc</string>
     </array>
     <key>public.kern2.LAT_hbar</key>
     <array>
@@ -9844,6 +9874,7 @@
       <string>racute</string>
       <string>rcaron</string>
       <string>rcommaaccent</string>
+      <string>rdotbelow</string>
     </array>
     <key>public.kern2.LAT_j</key>
     <array>
@@ -9879,6 +9910,7 @@
       <string>lcommaaccent</string>
       <string>ldot</string>
       <string>thorn</string>
+      <string>hdotbelow</string>
     </array>
     <key>public.kern2.LAT_lslash</key>
     <array>
@@ -9977,6 +10009,8 @@
       <string>otilde</string>
       <string>q</string>
       <string>schwa</string>
+      <string>ddotbelow</string>
+      <string>gcaron</string>
     </array>
     <key>public.kern2.LAT_o.sc</key>
     <array>
@@ -10018,6 +10052,7 @@
       <string>otilde.sc</string>
       <string>q.sc</string>
       <string>schwa.sc</string>
+      <string>gcaron.sc</string>
     </array>
     <key>public.kern2.LAT_oopen</key>
     <array>
@@ -10056,6 +10091,7 @@
       <string>tcaron</string>
       <string>tcedilla</string>
       <string>tcommaaccent</string>
+      <string>tdotbelow</string>
     </array>
     <key>public.kern2.LAT_t.sc</key>
     <array>
@@ -10064,6 +10100,7 @@
       <string>tcaron.sc</string>
       <string>tcedilla.sc</string>
       <string>tcommaaccent.sc</string>
+      <string>tdotbelow.sc</string>
     </array>
     <key>public.kern2.LAT_u</key>
     <array>
@@ -10121,10 +10158,13 @@
       <string>yhook</string>
       <string>yhookabove</string>
       <string>ytilde</string>
+      <string>gamma-latin</string>
     </array>
     <key>public.kern2.LAT_v.sc</key>
     <array>
       <string>v.sc</string>
+      <string>gamma-latin.sc</string>
+      <string>gamma-latin.sc.alt</string>
     </array>
     <key>public.kern2.LAT_w</key>
     <array>
@@ -10168,6 +10208,7 @@
       <string>zacute</string>
       <string>zcaron</string>
       <string>zdotaccent</string>
+      <string>zdotbelow</string>
     </array>
     <key>public.kern2.LAT_z.sc</key>
     <array>
@@ -10175,6 +10216,7 @@
       <string>zacute.sc</string>
       <string>zcaron.sc</string>
       <string>zdotaccent.sc</string>
+      <string>zdotbelow.sc</string>
     </array>
     <key>public.kern2.Las-georgian</key>
     <array>

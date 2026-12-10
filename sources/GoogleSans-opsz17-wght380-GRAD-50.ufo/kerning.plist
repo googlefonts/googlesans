@@ -123,6 +123,30 @@
       <key>public.kern2.quoteleft</key>
       <integer>-10</integer>
     </dict>
+    <key>Gamma-latin</key>
+    <dict>
+      <key>public.kern2.LAT_A</key>
+      <integer>-40</integer>
+      <key>public.kern2.LAT_AE</key>
+      <integer>-50</integer>
+      <key>public.kern2.LAT_J</key>
+      <integer>-50</integer>
+      <key>public.kern2.LAT_O</key>
+      <integer>-15</integer>
+      <key>public.kern2.LAT_S</key>
+      <integer>-10</integer>
+    </dict>
+    <key>Gamma-latin.alt</key>
+    <dict>
+      <key>public.kern2.LAT_A</key>
+      <integer>-40</integer>
+      <key>public.kern2.LAT_AE</key>
+      <integer>-50</integer>
+      <key>public.kern2.LAT_J</key>
+      <integer>-40</integer>
+      <key>public.kern2.LAT_O</key>
+      <integer>-20</integer>
+    </dict>
     <key>GanTurned-georgian</key>
     <dict>
       <key>Kan-georgian</key>
@@ -10119,6 +10143,24 @@
       <integer>-60</integer>
       <key>ye-ethiopic</key>
       <integer>-10</integer>
+    </dict>
+    <key>gamma-latin.sc</key>
+    <dict>
+      <key>public.kern2.LAT_ae.sc</key>
+      <integer>-90</integer>
+      <key>public.kern2.LAT_t.sc</key>
+      <integer>20</integer>
+    </dict>
+    <key>gamma-latin.sc.alt</key>
+    <dict>
+      <key>public.kern2.LAT_a.sc</key>
+      <integer>-55</integer>
+      <key>public.kern2.LAT_ae.sc</key>
+      <integer>-100</integer>
+      <key>public.kern2.LAT_j.sc</key>
+      <integer>-80</integer>
+      <key>public.kern2.LAT_t.sc</key>
+      <integer>20</integer>
     </dict>
     <key>ge-ethiopic</key>
     <dict>
@@ -43287,6 +43329,10 @@
     </dict>
     <key>public.kern1.LAT_A</key>
     <dict>
+      <key>Gamma-latin</key>
+      <integer>-40</integer>
+      <key>Gamma-latin.alt</key>
+      <integer>-40</integer>
       <key>comma</key>
       <integer>20</integer>
       <key>eth</key>
@@ -43579,6 +43625,8 @@
     </dict>
     <key>public.kern1.LAT_G</key>
     <dict>
+      <key>Gamma-latin</key>
+      <integer>-10</integer>
       <key>public.kern2.LAT_AE</key>
       <integer>-45</integer>
       <key>public.kern2.LAT_Bhook</key>
@@ -43667,6 +43715,8 @@
     </dict>
     <key>public.kern1.LAT_K</key>
     <dict>
+      <key>Gamma-latin</key>
+      <integer>-20</integer>
       <key>eth</key>
       <integer>-20</integer>
       <key>public.kern2.LAT_A</key>
@@ -43753,6 +43803,10 @@
     </dict>
     <key>public.kern1.LAT_L</key>
     <dict>
+      <key>Gamma-latin</key>
+      <integer>-60</integer>
+      <key>Gamma-latin.alt</key>
+      <integer>-50</integer>
       <key>public.kern2.LAT_A</key>
       <integer>20</integer>
       <key>public.kern2.LAT_Bhook</key>
@@ -43834,6 +43888,10 @@
     </dict>
     <key>public.kern1.LAT_O</key>
     <dict>
+      <key>Gamma-latin</key>
+      <integer>-15</integer>
+      <key>Gamma-latin.alt</key>
+      <integer>-20</integer>
       <key>public.kern2.LAT_A</key>
       <integer>-30</integer>
       <key>public.kern2.LAT_AE</key>
@@ -43918,6 +43976,10 @@
     </dict>
     <key>public.kern1.LAT_P</key>
     <dict>
+      <key>Gamma-latin</key>
+      <integer>-20</integer>
+      <key>Gamma-latin.alt</key>
+      <integer>-15</integer>
       <key>eth</key>
       <integer>-40</integer>
       <key>public.kern2.CYR_Chea</key>
@@ -44020,6 +44082,8 @@
     </dict>
     <key>public.kern1.LAT_S</key>
     <dict>
+      <key>Gamma-latin</key>
+      <integer>-10</integer>
       <key>public.kern2.LAT_AE</key>
       <integer>-15</integer>
       <key>public.kern2.LAT_S</key>
@@ -44811,6 +44875,8 @@
     <dict>
       <key>comma</key>
       <integer>20</integer>
+      <key>gamma-latin.sc.alt</key>
+      <integer>-55</integer>
       <key>public.kern2.LAT_a.sc</key>
       <integer>10</integer>
       <key>public.kern2.LAT_ae.sc</key>
@@ -45476,6 +45542,10 @@
     </dict>
     <key>public.kern1.LAT_t.sc</key>
     <dict>
+      <key>gamma-latin.sc</key>
+      <integer>20</integer>
+      <key>gamma-latin.sc.alt</key>
+      <integer>20</integer>
       <key>public.kern2.LAT_a.sc</key>
       <integer>-70</integer>
       <key>public.kern2.LAT_ae.sc</key>

@@ -133,6 +133,34 @@
       <key>public.kern2.quoteleft</key>
       <integer>-10</integer>
     </dict>
+    <key>Gamma-latin</key>
+    <dict>
+      <key>public.kern2.LAT_A</key>
+      <integer>-50</integer>
+      <key>public.kern2.LAT_AE</key>
+      <integer>-70</integer>
+      <key>public.kern2.LAT_J</key>
+      <integer>-100</integer>
+      <key>public.kern2.LAT_O</key>
+      <integer>-10</integer>
+      <key>public.kern2.LAT_S</key>
+      <integer>-10</integer>
+      <key>public.kern2.LAT_T</key>
+      <integer>20</integer>
+    </dict>
+    <key>Gamma-latin.alt</key>
+    <dict>
+      <key>public.kern2.LAT_A</key>
+      <integer>-40</integer>
+      <key>public.kern2.LAT_AE</key>
+      <integer>-50</integer>
+      <key>public.kern2.LAT_J</key>
+      <integer>-50</integer>
+      <key>public.kern2.LAT_O</key>
+      <integer>-30</integer>
+      <key>public.kern2.LAT_T</key>
+      <integer>10</integer>
+    </dict>
     <key>Gan-georgian</key>
     <dict>
       <key>Zen-georgian</key>
@@ -11527,6 +11555,25 @@
       <integer>50</integer>
       <key>yaa-ethiopic</key>
       <integer>-75</integer>
+    </dict>
+    <key>gamma-latin</key>
+    <dict>
+      <key>public.kern2.LAT_l</key>
+      <integer>-10</integer>
+    </dict>
+    <key>gamma-latin.sc</key>
+    <dict>
+      <key>public.kern2.LAT_ae.sc</key>
+      <integer>-90</integer>
+    </dict>
+    <key>gamma-latin.sc.alt</key>
+    <dict>
+      <key>public.kern2.LAT_ae.sc</key>
+      <integer>-80</integer>
+      <key>public.kern2.LAT_h.sc</key>
+      <integer>-10</integer>
+      <key>public.kern2.LAT_j.sc</key>
+      <integer>-60</integer>
     </dict>
     <key>ge-ethiopic</key>
     <dict>
@@ -46722,6 +46769,10 @@
     </dict>
     <key>public.kern1.LAT_A</key>
     <dict>
+      <key>Gamma-latin</key>
+      <integer>-50</integer>
+      <key>Gamma-latin.alt</key>
+      <integer>-50</integer>
       <key>comma</key>
       <integer>20</integer>
       <key>public.kern2.LAT_A</key>
@@ -46858,6 +46909,10 @@
     </dict>
     <key>public.kern1.LAT_C</key>
     <dict>
+      <key>Gamma-latin</key>
+      <integer>-30</integer>
+      <key>Gamma-latin.alt</key>
+      <integer>-20</integer>
       <key>public.kern2.LAT_Bhook</key>
       <integer>-20</integer>
       <key>public.kern2.LAT_Lslash</key>
@@ -47022,6 +47077,10 @@
     </dict>
     <key>public.kern1.LAT_G</key>
     <dict>
+      <key>Gamma-latin</key>
+      <integer>-50</integer>
+      <key>Gamma-latin.alt</key>
+      <integer>-30</integer>
       <key>public.kern2.LAT_AE</key>
       <integer>-45</integer>
       <key>public.kern2.LAT_Bhook</key>
@@ -47210,6 +47269,10 @@
     </dict>
     <key>public.kern1.LAT_L</key>
     <dict>
+      <key>Gamma-latin</key>
+      <integer>-50</integer>
+      <key>Gamma-latin.alt</key>
+      <integer>-40</integer>
       <key>public.kern2.LAT_A</key>
       <integer>20</integer>
       <key>public.kern2.LAT_Bhook</key>
@@ -47293,6 +47356,10 @@
     </dict>
     <key>public.kern1.LAT_O</key>
     <dict>
+      <key>Gamma-latin</key>
+      <integer>-40</integer>
+      <key>Gamma-latin.alt</key>
+      <integer>-40</integer>
       <key>public.kern2.CYR_Te</key>
       <integer>-40</integer>
       <key>public.kern2.LAT_A</key>
@@ -47369,6 +47436,10 @@
     </dict>
     <key>public.kern1.LAT_P</key>
     <dict>
+      <key>Gamma-latin</key>
+      <integer>-20</integer>
+      <key>Gamma-latin.alt</key>
+      <integer>-30</integer>
       <key>public.kern2.LAT_A</key>
       <integer>-60</integer>
       <key>public.kern2.LAT_AE</key>
@@ -47438,6 +47509,10 @@
     </dict>
     <key>public.kern1.LAT_R</key>
     <dict>
+      <key>Gamma-latin</key>
+      <integer>-20</integer>
+      <key>Gamma-latin.alt</key>
+      <integer>-15</integer>
       <key>public.kern2.LAT_A</key>
       <integer>20</integer>
       <key>public.kern2.LAT_Lslash</key>
@@ -47471,6 +47546,8 @@
     </dict>
     <key>public.kern1.LAT_S</key>
     <dict>
+      <key>Gamma-latin</key>
+      <integer>-30</integer>
       <key>public.kern2.LAT_AE</key>
       <integer>-15</integer>
       <key>public.kern2.LAT_S</key>
@@ -47502,6 +47579,8 @@
     </dict>
     <key>public.kern1.LAT_T</key>
     <dict>
+      <key>Gamma-latin</key>
+      <integer>20</integer>
       <key>eth</key>
       <integer>-30</integer>
       <key>itilde</key>
@@ -48461,6 +48540,10 @@
     </dict>
     <key>public.kern1.LAT_h.sc</key>
     <dict>
+      <key>gamma-latin.sc</key>
+      <integer>-10</integer>
+      <key>gamma-latin.sc.alt</key>
+      <integer>-20</integer>
       <key>public.kern2.LAT_eth.sc</key>
       <integer>10</integer>
     </dict>
@@ -48556,6 +48639,8 @@
     </dict>
     <key>public.kern1.LAT_l</key>
     <dict>
+      <key>gamma-latin</key>
+      <integer>-15</integer>
       <key>itilde</key>
       <integer>30</integer>
       <key>public.kern2.LAT_hbar</key>

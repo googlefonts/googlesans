@@ -549,6 +549,7 @@ lookup c2sc_letters {
     sub Eth by eth.sc;
     sub Dcaron by dcaron.sc;
     sub Dcroat by dcroat.sc;
+    sub Ddotbelow by ddotbelow.sc;
     sub Dhook by dhook.sc;
     sub E by e.sc;
     sub Eacute by eacute.sc;
@@ -571,7 +572,9 @@ lookup c2sc_letters {
     sub Etilde by etilde.sc;
     sub F by f.sc;
     sub G by g.sc;
+    sub Gamma-latin by gamma-latin.sc;
     sub Gbreve by gbreve.sc;
+    sub Gcaron by gcaron.sc;
     sub Gcircumflex by gcircumflex.sc;
     sub Gcommaaccent by gcommaaccent.sc;
     sub Gdotaccent by gdotaccent.sc;
@@ -579,6 +582,7 @@ lookup c2sc_letters {
     sub H by h.sc;
     sub Hbar by hbar.sc;
     sub Hcircumflex by hcircumflex.sc;
+    sub Hdotbelow by hdotbelow.sc;
     sub I by i.sc;
     sub Iacute by iacute.sc;
     sub Ibreve by ibreve.sc;
@@ -644,6 +648,7 @@ lookup c2sc_letters {
     sub Racute by racute.sc;
     sub Rcaron by rcaron.sc;
     sub Rcommaaccent by rcommaaccent.sc;
+    sub Rdotbelow by rdotbelow.sc;
     sub S by s.sc;
     sub Sacute by sacute.sc;
     sub Scaron by scaron.sc;
@@ -657,6 +662,7 @@ lookup c2sc_letters {
     sub Tcaron by tcaron.sc;
     sub Tcedilla by tcedilla.sc;
     sub Tcommaaccent by tcommaaccent.sc;
+    sub Tdotbelow by tdotbelow.sc;
     sub U by u.sc;
     sub Uacute by uacute.sc;
     sub Ubreve by ubreve.sc;
@@ -696,6 +702,7 @@ lookup c2sc_letters {
     sub Zacute by zacute.sc;
     sub Zcaron by zcaron.sc;
     sub Zdotaccent by zdotaccent.sc;
+    sub Zdotbelow by zdotbelow.sc;
     sub A-cy by a-cy.sc;
     sub Be-cy by be-cy.sc;
     sub Ve-cy by ve-cy.sc;
@@ -1025,6 +1032,7 @@ lookup smcp_letters {
     sub ccircumflex by ccircumflex.sc;
     sub cdotaccent by cdotaccent.sc;
     sub d by d.sc;
+    sub ddotbelow by ddotbelow.sc;
     sub eth by eth.sc;
     sub dcaron by dcaron.sc;
     sub dcroat by dcroat.sc;
@@ -1050,13 +1058,16 @@ lookup smcp_letters {
     sub etilde by etilde.sc;
     sub f by f.sc;
     sub g by g.sc;
+    sub gamma-latin by gamma-latin.sc;
     sub gbreve by gbreve.sc;
+    sub gcaron by gcaron.sc;
     sub gcircumflex by gcircumflex.sc;
     sub gcommaaccent by gcommaaccent.sc;
     sub gdotaccent by gdotaccent.sc;
     sub h by h.sc;
     sub hbar by hbar.sc;
     sub hcircumflex by hcircumflex.sc;
+    sub hdotbelow by hdotbelow.sc;
     sub idotless by i.sc;
     sub iacute by iacute.sc;
     sub ibreve by ibreve.sc;
@@ -1121,6 +1132,7 @@ lookup smcp_letters {
     sub racute by racute.sc;
     sub rcaron by rcaron.sc;
     sub rcommaaccent by rcommaaccent.sc;
+    sub rdotbelow by rdotbelow.sc;
     sub s by s.sc;
     sub sacute by sacute.sc;
     sub scaron by scaron.sc;
@@ -1134,6 +1146,7 @@ lookup smcp_letters {
     sub tcaron by tcaron.sc;
     sub tcedilla by tcedilla.sc;
     sub tcommaaccent by tcommaaccent.sc;
+    sub tdotbelow by tdotbelow.sc;
     sub u by u.sc;
     sub uacute by uacute.sc;
     sub ubreve by ubreve.sc;
@@ -1173,6 +1186,7 @@ lookup smcp_letters {
     sub zacute by zacute.sc;
     sub zcaron by zcaron.sc;
     sub zdotaccent by zdotaccent.sc;
+    sub zdotbelow by zdotbelow.sc;
     sub a-cy by a-cy.sc;
     sub be-cy by be-cy.sc;
     sub ve-cy by ve-cy.sc;
