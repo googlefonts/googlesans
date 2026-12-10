@@ -14,7 +14,7 @@ Optional dependencies for project maintainers include:
 
 ## Quickstart
 
-Source files are located on the directory path: `source/GoogleSans`.
+Source files are located on the directory path: `sources/`.
 
 Run the following commands in the root of the repository to install the required build dependencies in a Python virtual environment and compile all variable and static instance fonts:
 
@@ -38,11 +38,8 @@ Please refer to the documentation below for additional details.
 
 ## Google Sans Build
 
-The Google Sans build workflow uses `make` targets to build a Python 3 virtual environment, install all required compiler dependencies at appropriate versions, and compile the fonts from Glyphs source files. See the root level `Makefile` and source subdirectory `source/Makefile` for the full set of annotated make targets.
+The Google Sans build workflow uses `make` targets, `uv`, and `gftools builder` to build a Python 3 virtual environment, install all required compiler dependencies at appropriate versions, and compile the fonts from Glyphs source files. See the root level `Makefile` for the full set of annotated make targets.
 
-### Create a Python 3 virtual environment
-
-The build process requires a Python 3 virtual environment. The virtual environment is created with the command `make setup`. See the Install Build Dependencies section below for additional details.
 
 ### Install build dependencies
 
@@ -51,7 +48,7 @@ The build process uses the root level `requirements.txt` file definitions of pro
 Install build dependencies by running the following command in the root of the repository:
 
 ```
-$ make setup
+$ uv venv
 ```
 
 ### Build fonts
@@ -59,18 +56,13 @@ $ make setup
 Build all defined static instance and variable fonts by running the following command in the root of the repository:
 
 ```
-$ make
+$ make build
 ```
 
-The build paths are `build/GoogleSans/static` and `build/GoogleSans/variable` for static instance and variable fonts, respectively.
+The build paths are `fonts/static` and `fonts/variable` for static instance and variable fonts, respectively.
 
-Individual styles are with explicit make targets. For instance, to build the Google Sans Medium static font instance, use the following make command:
 
-```
-$ make gs-medium
-```
-
-Please refer to the `source/Makefile` for the full set of make build targets.
+Please refer to the top-level `Makefile` for the full set of make build targets.
 
 #### Build incoming Glyphs.app sources
 

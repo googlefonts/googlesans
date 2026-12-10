@@ -97,7 +97,7 @@ $ python3 scripts/gs-normalize-designspace.py
 
 To make merges into the main source base as seamless as possible, vendors should
 
-* Place their source files into the existing `source/GoogleSans/` directory but use different names from the base sources.
+* Place their source files into the existing `sources/` directory but use different names from the base sources.
 * Ideally make no use of intermediate (brace) layers if the design allows it.
 * Name all glyphs according to the naming standard used by Glyphs.app and ideally not change them after the first time they've been imported to the base sources.
 * Keep the sources buildable with `fontmake`. Various advanced Glyphs.app features are off-limits because the open-source pipeline does not support them, among them smart components.
@@ -120,7 +120,7 @@ A glyph list is enough for the import. The import script will grab all kerning g
 If you want more control over what groups are imported, you can provide a group list. Getting a group list needs a script, as Glyphs.app and Fontlab name kerning groups differently, making retrieval tedious. For Glyphs.app files, use:
 
 ```
-$ python3 scripts/gs-print-kerning-groups.py source/GoogleSans/GoogleSansSomeScript.glyphs --glyphs-list import_glyphs.txt > import_groups.txt
+$ python3 scripts/gs-print-kerning-groups.py sources/GoogleSansSomeScript.glyphs --glyphs-list import_glyphs.txt > import_groups.txt
 ```
 
 Example file contents:
@@ -156,24 +156,24 @@ converted to the Designspace + UFO format.
 
 ### Steps needed only when importing a Glyphs.app File
 
-1. Place the vendor's Glyphs.app sources in the `source/GoogleSans/staging/` folder in this repository. If the folder does not yet exist, create it.
+1. Place the vendor's Glyphs.app sources in the `sources/staging/` folder in this repository. If the folder does not yet exist, create it.
 
-2. Turn the vendor's Glyphs.app sources into UFOs, in the same `source/GoogleSans/staging/` folder:
+2. Turn the vendor's Glyphs.app sources into UFOs, in the same `sources/staging/` folder:
 
 ```bash
-$ python scripts/gs-glyphs2ufo.py source/GoogleSans/staging/*.glyphs
+$ python scripts/gs-glyphs2ufo.py sources/staging/*.glyphs
 ```
 
-Assuming the vendor delivered 2 Glyphs.app source files, uprights and italics, the `gs-glyphs2ufo.py` script will convert both to Designspace + UFOs and place them into the same `source/GoogleSans/staging/` folder.
+Assuming the vendor delivered 2 Glyphs.app source files, uprights and italics, the `gs-glyphs2ufo.py` script will convert both to Designspace + UFOs and place them into the same `sources/staging/` folder.
 
 ### Steps in common for Designspace + UFO or Glyphs.app imports
 
 3. Import the resulting Designspaces into their intended target Designspaces:
 
 ```bash
-$ python3 scripts/gs-merge-designspace.py --source source/GoogleSans/staging/GoogleSansSomeScript.designspace --target source/GoogleSans/GoogleSans.designspace --import-glyphs-file source/GoogleSans/staging/import_glyphs.txt
+$ python3 scripts/gs-merge-designspace.py --source sources/staging/GoogleSansSomeScript.designspace --target sources/GoogleSans.designspace --import-glyphs-file sources/staging/import_glyphs.txt
 
-$ python3 scripts/gs-merge-designspace.py --source source/GoogleSans/staging/GoogleSansSomeScript-Italic.designspace --target source/GoogleSans/GoogleSans-Italic.designspace --import-glyphs-file source/GoogleSans/staging/import_glyphs_italic.txt
+$ python3 scripts/gs-merge-designspace.py --source sources/staging/GoogleSansSomeScript-Italic.designspace --target sources/GoogleSans-Italic.designspace --import-glyphs-file sources/staging/import_glyphs_italic.txt
 ```
 
 (Note: if you also have a group list, specify it as an additional switch like so: `--import-groups-file import_groups_italic.txt`)
@@ -193,7 +193,7 @@ print(Glyphs.productionGlyphName("k_ssa_uMatra-tamil"))
 8. Run the production name checks, to look for edge cases that may have slipped through (e.g. multiple glyphs being assigned the same production name):
 
 ```bash
-python3 scripts/check-production-names.py source/GoogleSans/*.designspace
+python3 scripts/check-production-names.py sources/*.designspace
 ```
 
 ![Quality Assurance Workflow](assets/merge_process.png)

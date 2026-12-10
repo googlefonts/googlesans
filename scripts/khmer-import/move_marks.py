@@ -178,16 +178,16 @@ def scan_composites(ufo):
 
 
 ufo_reference_upright = ufoLib2.Font.open(
-    "source/GoogleSans/staging/u/GoogleSansKHLooped-TextRegular.ufo"
+    "sources/staging/u/GoogleSansKHLooped-TextRegular.ufo"
 )
 composite_graph = scan_composites(ufo_reference_upright)
-for ufo_path in Path("source/GoogleSans/staging/u").glob("*.ufo"):
+for ufo_path in Path("sources/staging/u").glob("*.ufo"):
     move_marks(composite_graph, ufo_path)
 
 
 ufo_reference_italic = ufoLib2.Font.open(
-    "source/GoogleSans/staging/i/GoogleSansKHLooped-TextRegularItalic.ufo"
+    "sources/staging/i/GoogleSansKHLooped-TextRegularItalic.ufo"
 )
 composite_graph = scan_composites(ufo_reference_italic)
-for ufo_path in Path("source/GoogleSans/staging/i").glob("*.ufo"):
+for ufo_path in Path("sources/staging/i").glob("*.ufo"):
     move_marks(composite_graph, ufo_path)
