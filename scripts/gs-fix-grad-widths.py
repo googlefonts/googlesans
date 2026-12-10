@@ -37,7 +37,7 @@ DEFAULT_GRADE_UFO_MAP = {
 }
 
 
-TARGET_DIR = Path("source/GoogleSans/")
+TARGET_DIR = Path("sources/")
 
 for src, grad_master_list in DEFAULT_GRADE_UFO_MAP.items():
     default_master = Font.open(TARGET_DIR / src)
