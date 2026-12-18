@@ -65,26 +65,26 @@ Usage (the GoogleSans Telugu/Arabic variable features, run from the repo root;
 --include-dir defaults to the fragment directory, so --context resolves there):
 
     python scripts/merge_variable_fea.py \
-        source/GoogleSans/telugu-opsz18-wght380.fea \
-        source/GoogleSans/telugu-opsz18-wght734.fea \
-        source/GoogleSans/telugu-opsz17-wght380.fea \
-        source/GoogleSans/telugu-opsz17-wght734.fea \
+        sources/telugu-opsz18-wght380.fea \
+        sources/telugu-opsz18-wght734.fea \
+        sources/telugu-opsz17-wght380.fea \
+        sources/telugu-opsz17-wght734.fea \
         -l "opsz=18,wght=400" "opsz=18,wght=700" "opsz=17,wght=400" "opsz=17,wght=700" \
-        --ufo source/GoogleSans/GoogleSans-opsz18-wght380-GRAD0.ufo \
+        --ufo sources/GoogleSans-opsz18-wght380-GRAD0.ufo \
         --context telugu.fea \
-        -o source/GoogleSans/telugu-variable.fea
+        -o sources/telugu-variable.fea
 
     python scripts/merge_variable_fea.py \
-        source/GoogleSans/arabic-opsz18-wght380.fea \
-        source/GoogleSans/arabic-opsz18-wght734.fea \
-        source/GoogleSans/arabic-opsz17-wght380.fea \
-        source/GoogleSans/arabic-opsz17-wght734.fea \
+        sources/arabic-opsz18-wght380.fea \
+        sources/arabic-opsz18-wght734.fea \
+        sources/arabic-opsz17-wght380.fea \
+        sources/arabic-opsz17-wght734.fea \
         -l "opsz=18,wght=400" "opsz=18,wght=700" "opsz=17,wght=400" "opsz=17,wght=700" \
-        --ufo source/GoogleSans/GoogleSans-opsz18-wght380-GRAD0.ufo \
-        -o source/GoogleSans/arabic-variable.fea
+        --ufo sources/GoogleSans-opsz18-wght380-GRAD0.ufo \
+        -o sources/arabic-variable.fea
 
 Telugu-Italic mirrors the Telugu command with the italic per-master fragments and
---ufo source/GoogleSans/GoogleSansItalic-opsz18-wght380-GRAD0.ufo.
+--ufo sources/GoogleSansItalic-opsz18-wght380-GRAD0.ufo.
 """
 
 import argparse

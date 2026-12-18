@@ -48,7 +48,7 @@ PRODUCTION_NAMES = {
     "yhook.sc": "uni01B4.sc",
 }
 
-for ufo_path in Path("source/GoogleSans").glob("*.ufo"):
+for ufo_path in Path("sources").glob("*.ufo"):
     font = Font.open(ufo_path)
     production_names = font.lib["public.postscriptNames"]
     for design, production in PRODUCTION_NAMES.items():

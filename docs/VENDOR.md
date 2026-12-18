@@ -72,9 +72,9 @@ We ask the following from vendors who contribute to the Google Sans project:
 If you work in Glyphs.app and want to generate sources for modification, skip using Glyphs.app's built-in importer / exporter functionality. Instead, run:
 
 ```
-$ python3 scripts/gs-ufo2glyphs.py source/GoogleSans/GoogleSans.designspace
+$ python3 scripts/gs-ufo2glyphs.py sources/GoogleSans.designspace
 
-$ python3 scripts/gs-ufo2glyphs.py source/GoogleSans/GoogleSans-Italic.designspace
+$ python3 scripts/gs-ufo2glyphs.py sources/GoogleSans-Italic.designspace
 ```
 
 It's best to rename the files to include the script you're working on, e.g. "GoogleSans_Devanagari.glyphs".

@@ -8,7 +8,7 @@ type GlyphsGlyphCategory = Literal[
 ]
 
 
-UFO_PATHS = sorted(Path("source/GoogleSans").glob("*.ufo"))
+UFO_PATHS = sorted(Path("sources").glob("*.ufo"))
 
 # The data to update!
 # Fontspector gives postscript names, so that's the key.

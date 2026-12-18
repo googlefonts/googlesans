@@ -35,8 +35,8 @@ from fontTools.pens.recordingPen import DecomposingRecordingPen, RecordingPen
 from fontTools.pens.roundingPen import RoundingPen
 
 ROOT_DIR = Path(__file__).parent.parent.parent
-RESPACED_DIR = ROOT_DIR / "source/GoogleSans"
-TARGET_DIR = ROOT_DIR / "../googlesans-mark-weights/source/GoogleSans"
+RESPACED_DIR = ROOT_DIR / "sources"
+TARGET_DIR = ROOT_DIR / "../googlesans-mark-weights/sources"
 
 MAIN_UFOS = [
     "GoogleSans-opsz17-wght380-GRAD0.ufo",

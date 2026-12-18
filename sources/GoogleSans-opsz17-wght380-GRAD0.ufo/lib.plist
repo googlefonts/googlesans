@@ -8458,6 +8458,30 @@
       <string>dieresiscomb_acutecomb</string>
       <string>dieresiscomb_caroncomb</string>
       <string>dieresiscomb_macroncomb</string>
+      <string>Ddotbelow</string>
+      <string>Gcaron</string>
+      <string>Hdotbelow</string>
+      <string>Rdotbelow</string>
+      <string>Tdotbelow</string>
+      <string>Gamma-latin</string>
+      <string>Zdotbelow</string>
+      <string>Gamma-latin.alt</string>
+      <string>ddotbelow</string>
+      <string>gamma-latin</string>
+      <string>gcaron</string>
+      <string>hdotbelow</string>
+      <string>rdotbelow</string>
+      <string>tdotbelow</string>
+      <string>zdotbelow</string>
+      <string>ddotbelow.sc</string>
+      <string>gamma-latin.sc</string>
+      <string>gcaron.sc</string>
+      <string>hdotbelow.sc</string>
+      <string>rdotbelow.sc</string>
+      <string>tdotbelow.sc</string>
+      <string>zdotbelow.sc</string>
+      <string>gamma-latin.sc.alt</string>
+      <string>minusbelowcomb</string>
     </array>
     <key>public.openTypeCategories</key>
     <dict>
@@ -8618,6 +8642,8 @@
       <key>Dcaron</key>
       <string>base</string>
       <key>Dcroat</key>
+      <string>base</string>
+      <key>Ddotbelow</key>
       <string>base</string>
       <key>De-cy</key>
       <string>base</string>
@@ -8799,6 +8825,8 @@
       <string>base</string>
       <key>Gbreve</key>
       <string>base</string>
+      <key>Gcaron</key>
+      <string>base</string>
       <key>Gcircumflex</key>
       <string>base</string>
       <key>Gcommaaccent</key>
@@ -8830,6 +8858,8 @@
       <key>Hbar</key>
       <string>base</string>
       <key>Hcircumflex</key>
+      <string>base</string>
+      <key>Hdotbelow</key>
       <string>base</string>
       <key>I</key>
       <string>base</string>
@@ -9141,6 +9171,8 @@
       <string>base</string>
       <key>Rcommaaccent</key>
       <string>base</string>
+      <key>Rdotbelow</key>
+      <string>base</string>
       <key>Reversedze-cy</key>
       <string>base</string>
       <key>Rho</key>
@@ -9182,6 +9214,8 @@
       <key>Tcedilla</key>
       <string>base</string>
       <key>Tcommaaccent</key>
+      <string>base</string>
+      <key>Tdotbelow</key>
       <string>base</string>
       <key>Te-cy</key>
       <string>base</string>
@@ -9326,6 +9360,8 @@
       <key>Zcaron</key>
       <string>base</string>
       <key>Zdotaccent</key>
+      <string>base</string>
+      <key>Zdotbelow</key>
       <string>base</string>
       <key>Ze-cy</key>
       <string>base</string>
@@ -11157,6 +11193,10 @@
       <string>base</string>
       <key>ddoo-telugu</key>
       <string>base</string>
+      <key>ddotbelow</key>
+      <string>base</string>
+      <key>ddotbelow.sc</key>
+      <string>base</string>
       <key>ddu-ethiopic</key>
       <string>base</string>
       <key>ddu-kannada</key>
@@ -12233,6 +12273,10 @@
       <string>base</string>
       <key>gbreve.sc</key>
       <string>base</string>
+      <key>gcaron</key>
+      <string>base</string>
+      <key>gcaron.sc</key>
+      <string>base</string>
       <key>gcircumflex</key>
       <string>base</string>
       <key>gcircumflex.sc</key>
@@ -12686,6 +12730,10 @@
       <key>hcircumflex</key>
       <string>base</string>
       <key>hcircumflex.sc</key>
+      <string>base</string>
+      <key>hdotbelow</key>
+      <string>base</string>
+      <key>hdotbelow.sc</key>
       <string>base</string>
       <key>he-ethiopic</key>
       <string>base</string>
@@ -14719,6 +14767,8 @@
       <string>base</string>
       <key>miniKeheh-ar</key>
       <string>mark</string>
+      <key>minusbelowcomb</key>
+      <string>mark</string>
       <key>misraComma-ar</key>
       <string>base</string>
       <key>mo-ethiopic</key>
@@ -16709,6 +16759,10 @@
       <string>base</string>
       <key>rcommaaccent.sc</key>
       <string>base</string>
+      <key>rdotbelow</key>
+      <string>base</string>
+      <key>rdotbelow.sc</key>
+      <string>base</string>
       <key>re-ethiopic</key>
       <string>base</string>
       <key>re-kannada</key>
@@ -17972,6 +18026,10 @@
       <key>tcommaaccent</key>
       <string>base</string>
       <key>tcommaaccent.sc</key>
+      <string>base</string>
+      <key>tdotbelow</key>
+      <string>base</string>
+      <key>tdotbelow.sc</key>
       <string>base</string>
       <key>te-cy</key>
       <string>base</string>
@@ -19553,6 +19611,10 @@
       <string>base</string>
       <key>zdotaccent.sc</key>
       <string>base</string>
+      <key>zdotbelow</key>
+      <string>base</string>
+      <key>zdotbelow.sc</key>
+      <string>base</string>
       <key>ze-cy</key>
       <string>base</string>
       <key>ze-cy.sc</key>
@@ -19798,6 +19860,8 @@
       <string>uni0551</string>
       <key>Da-arm</key>
       <string>uni0534</string>
+      <key>Ddotbelow</key>
+      <string>uni1E0C</string>
       <key>De-cy</key>
       <string>uni0414</string>
       <key>De-cy.loclBGR</key>
@@ -19986,6 +20050,10 @@
       <string>uni2181</string>
       <key>Four-roman</key>
       <string>uni2163</string>
+      <key>Gamma-latin</key>
+      <string>uni0194</string>
+      <key>Gamma-latin.alt</key>
+      <string>uni0194.alt</string>
       <key>Gan-georgian</key>
       <string>uni1C92</string>
       <key>GanTurned-georgian</key>
@@ -20036,6 +20104,8 @@
       <string>uni042A</string>
       <key>Hastroke-cy</key>
       <string>uni04FE</string>
+      <key>Hdotbelow</key>
+      <string>uni1E24</string>
       <key>He-georgian</key>
       <string>uni1CB1</string>
       <key>Hie-georgian</key>
@@ -20326,6 +20396,8 @@
       <string>uni1CA0</string>
       <key>Rcommaaccent</key>
       <string>uni0156</string>
+      <key>Rdotbelow</key>
+      <string>uni1E5A</string>
       <key>Reh-arm</key>
       <string>uni0550</string>
       <key>Reversedze-cy</key>
@@ -20374,6 +20446,8 @@
       <string>uni0162</string>
       <key>Tcommaaccent</key>
       <string>uni021A</string>
+      <key>Tdotbelow</key>
+      <string>uni1E6C</string>
       <key>Te-cy</key>
       <string>uni0422</string>
       <key>Tedescender-cy</key>
@@ -20500,6 +20574,8 @@
       <string>uni046A</string>
       <key>Za-arm</key>
       <string>uni0536</string>
+      <key>Zdotbelow</key>
+      <string>uni1E92</string>
       <key>Ze-cy</key>
       <string>uni0417</string>
       <key>Zedescender-cy</key>
@@ -22610,6 +22686,10 @@
       <string>uni2D8D</string>
       <key>ddoo-telugu</key>
       <string>ddootelugu</string>
+      <key>ddotbelow</key>
+      <string>uni1E0D</string>
+      <key>ddotbelow.sc</key>
+      <string>uni1E0D.sc</string>
       <key>ddu-ethiopic</key>
       <string>uni12F9</string>
       <key>ddu-kannada</key>
@@ -23906,6 +23986,12 @@
       <string>gaatelugu</string>
       <key>gai-telugu.below</key>
       <string>gaitelugu.below</string>
+      <key>gamma-latin</key>
+      <string>uni0263</string>
+      <key>gamma-latin.sc</key>
+      <string>uni0263.sc</string>
+      <key>gamma-latin.sc.alt</key>
+      <string>uni0263.sc.alt</string>
       <key>gan-georgian</key>
       <string>uni10D2</string>
       <key>gau-kannada</key>
@@ -24542,6 +24628,10 @@
       <string>uni0CB90CCC</string>
       <key>hau-telugu</key>
       <string>hautelugu</string>
+      <key>hdotbelow</key>
+      <string>uni1E25</string>
+      <key>hdotbelow.sc</key>
+      <string>uni1E25.sc</string>
       <key>he-ethiopic</key>
       <string>uni1205</string>
       <key>he-georgian</key>
@@ -26958,6 +27048,8 @@
       <string>uni0DB80DD3</string>
       <key>mii-telugu</key>
       <string>miitelugu</string>
+      <key>minusbelowcomb</key>
+      <string>uni0320</string>
       <key>mo-ethiopic</key>
       <string>uni121E</string>
       <key>mo-kannada</key>
@@ -29426,6 +29518,10 @@
       <string>uni0157</string>
       <key>rcommaaccent.sc</key>
       <string>uni0157.sc</string>
+      <key>rdotbelow</key>
+      <string>uni1E5B</string>
+      <key>rdotbelow.sc</key>
+      <string>uni1E5B.sc</string>
       <key>re-ethiopic</key>
       <string>uni122D</string>
       <key>re-kannada</key>
@@ -30876,6 +30972,10 @@
       <string>uni021B</string>
       <key>tcommaaccent.sc</key>
       <string>uni021B.sc</string>
+      <key>tdotbelow</key>
+      <string>uni1E6D</string>
+      <key>tdotbelow.sc</key>
+      <string>uni1E6D.sc</string>
       <key>te-cy</key>
       <string>uni0442</string>
       <key>te-cy.loclBGR</key>
@@ -32670,6 +32770,10 @@
       <string>uni05D6</string>
       <key>zayindagesh-hb</key>
       <string>uniFB36</string>
+      <key>zdotbelow</key>
+      <string>uni1E93</string>
+      <key>zdotbelow.sc</key>
+      <string>uni1E93.sc</string>
       <key>ze-cy</key>
       <string>uni0437</string>
       <key>ze-cy.loclBGR</key>
